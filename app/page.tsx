@@ -7,13 +7,15 @@ import WhyHireMe from "@/components/WhyHireMe";
 import Journey from "@/components/Journey";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import Introduction from "@/components/Introduction";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white overflow-x-hidden">
       <Navbar />
-      <Hero />
-      <Results />
+<Hero />
+<Introduction />
+<Results />
 
       {/* Sales Playbook */}
       <section className="mx-auto w-full max-w-7xl px-6 py-24 md:px-10">
