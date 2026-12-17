@@ -44,6 +44,19 @@ export default function Hero() {
 >
   View My Experience
 </a>
+            <a
+  href="#introduction"
+  className="inline-flex items-center justify-center gap-2 rounded-full border border-green-500/50 px-8 py-4 font-semibold text-green-400 transition hover:bg-green-500/10"
+>
+  <svg
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    className="h-5 w-5"
+  >
+    <path d="M8 5v14l11-7z" />
+  </svg>
+  Watch My Introduction
+</a>
 
             <a
   href="#contact"
